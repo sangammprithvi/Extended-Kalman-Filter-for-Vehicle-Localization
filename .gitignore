@@ -1,0 +1,29 @@
+# script outputs: recreate with  python codes/run_all.py  then  python codes/run_adaptive.py
+generated/
+
+# local assistant notes
+CLAUDE.md
+
+# local report builder (report.pdf itself is committed)
+codes/make_report.py
+codes/report_template.html
+
+# long report and slide deck (kept locally only)
+ekf_tunnel_report.pdf
+presentation_slides.pdf
+
+# reference paper: IEEE copyright, do not redistribute (cited in report.pdf as [1])
+kalman_filters_for_vehicle_localization_ieee.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# temporary page written by: python codes/make_report.py --html
+report_preview.html
+
+# editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
